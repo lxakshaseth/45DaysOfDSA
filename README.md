@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0074-search-a-2d-matrix) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
 | [0074-search-a-2d-matrix](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0074-search-a-2d-matrix) |
 ## Linked List
 |  |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
 | [0093-restore-ip-addresses](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0093-restore-ip-addresses) |
 ## Greedy
 |  |
@@ -113,4 +116,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Hash Table
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
