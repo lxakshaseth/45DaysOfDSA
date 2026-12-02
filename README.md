@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0012-integer-to-roman) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Dynamic Programming
 |  |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0012-integer-to-roman) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0093-restore-ip-addresses](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0093-restore-ip-addresses) |
 ## Backtracking
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0012-integer-to-roman) |
 | [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
 ## Algorithm X
 |  |
