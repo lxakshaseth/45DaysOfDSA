@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0027-remove-element) |
 | [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0074-search-a-2d-matrix) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0042-trapping-rain-water) |
 | [0086-partition-list](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0086-partition-list) |
