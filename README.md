@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0093-restore-ip-addresses](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0093-restore-ip-addresses) |
+| [0344-reverse-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0344-reverse-string) |
 ## Backtracking
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0042-trapping-rain-water) |
 | [0086-partition-list](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0086-partition-list) |
+| [0344-reverse-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0344-reverse-string) |
 ## Breadth-First Search
 |  |
 | ------- |
