@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0093-restore-ip-addresses](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0093-restore-ip-addresses) |
 | [0344-reverse-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0344-reverse-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/1844-replace-all-digits-with-characters) |
 ## Backtracking
 |  |
 | ------- |
