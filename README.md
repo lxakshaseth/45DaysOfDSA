@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0029-divide-two-integers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Dynamic Programming
 |  |
@@ -154,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
