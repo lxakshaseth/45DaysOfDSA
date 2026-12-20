@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0074-search-a-2d-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0217-contains-duplicate) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0049-group-anagrams) |
 | [0093-restore-ip-addresses](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0093-restore-ip-addresses) |
 | [0344-reverse-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0344-reverse-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/1844-replace-all-digits-with-characters) |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0217-contains-duplicate) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Two Pointers
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0217-contains-duplicate) |
 ## Algorithm X
 |  |
