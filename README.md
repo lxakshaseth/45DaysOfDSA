@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0043-multiply-strings) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Dynamic Programming
 |  |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0043-multiply-strings](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0049-group-anagrams) |
 | [0093-restore-ip-addresses](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0093-restore-ip-addresses) |
 | [0344-reverse-string](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0344-reverse-string) |
@@ -170,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0029-divide-two-integers) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/lxakshaseth/45DaysOfDSA/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
